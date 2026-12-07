@@ -55,7 +55,7 @@ function NavBar() {
           <nav
             id="mobile-navigation"
             aria-label="Mobile navigation"
-            className="absolute right-4 left-4 top-full z-50 rounded-lg bg-white px-6 py-6 shadow-xl lg:hidden"
+            className="fixed right-4 left-4 top-18 z-50 rounded-lg bg-white px-6 py-6 shadow-xl lg:hidden"
           >
             <ul className="flex flex-col gap-4">
               <li><Link className="block" to="/" onClick={closeMenu}>Home</Link></li>
