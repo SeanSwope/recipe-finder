@@ -1,0 +1,54 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-nunito: "Nunito", sans-serif;
+  --font-nunito-sans: "Nunito Sans", sans-serif;
+
+  --color-nuetral-900: #163A34;
+  --color-nuetral-600: #395852;
+  --color-nuetral-300: #D0DCD9;
+  --color-nuetral-200: #E0E6E3;
+  --color-nuetral-100: #F6F5F1;
+  --color-neutral-0: #FFF;
+
+  --color-orange-500: #FE9F6B;
+  --color-te4al-500: #49AC9B;
+  --color-indigo-500: #697DDB;
+}
+
+@layer base {
+  h1 {
+    @apply text-[40px] leading-[1.2] tracking-[-2px] font-extrabold text-neutral-900;
+    @apply md:text-5xl;
+  }
+  h1 {
+    @apply font-nunito font-extrabold text-[52px] tracking-[-2px] normal-case;
+    @apply md:text-[64px];
+    @apply lg:text-[72px];
+  }
+
+  h2 {
+    @apply font-nunito font-extrabold text-[40px] tracking-[-2px] normal-case;
+    @apply md:text-[48px];
+  }
+  
+  h3 {
+    @apply font-nunito font-bold text-[32px] tracking-[-1px] normal-case;
+  }
+  
+  h4 {
+    @apply font-nunito font-bold text-[24px] tracking-[-1px] normal-case;
+  }
+  
+  h5 {
+    @apply font-nunito font-bold text-[20px] tracking-[-0.5px] normal-case;
+  }
+  
+  p {
+    @apply font-nunito-sans font-medium text-[20px] tracking-[-0.4px] normal-case;
+  }
+}
+
+.text-preset-9 {
+  @apply font-nunito-sans font-medium text-[16px] tracking-[-0.3px] normal-case;
+}
