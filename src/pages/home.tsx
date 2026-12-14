@@ -14,13 +14,22 @@ function HomePage() {
   const navigate = useNavigate();
 
   const browseRecipes = () => {
+    console.log("Navigating to recipes page");
     navigate("/recipes");
   }
 
   return ( 
     <div id="whole-page" className="relative container w-full">
-      <div id="hero-section" className="flex flex-col items-start pt-10 pb-0 px-4 w-full">
-        <div id="hero-content" className="flex flex-col items-start p-0 w-fit gap-2">
+        <img
+          src={imageSquiggle}
+          alt=""
+          className="absolute -left-50 top-30
+                h-[518.56px] w-[634.12px] max-w-none
+                origin-top-left rotate-[-4.18deg] opacity-40
+                overflow-hidden z-0"/>
+
+      <div id="hero-section" className="flex flex-col items-start pt-10 pb-0 px-4 w-full gap-10">
+        <div id="hero-content" className="z-10 flex flex-col items-start p-0 w-fit gap-2">
           <div id="hero-text" className="relative flex flex-col items-start p-0 gap-2">
             <div id="hero-background" className="absolute left-0 top-7.25 w-45.75 h-5.75 bg-orange-500/40"></div>
             <div>
@@ -38,18 +47,8 @@ function HomePage() {
             Start exploring
           </button>   
         </div>
-
-        <img
-          src={imageSquiggle}
-          alt=""
-          className="absolute -left-64.25 top-57.5
-                h-[518.56px] w-[634.12px] max-w-none
-                origin-top-left rotate-[-4.18deg] opacity-40"
-        />
-
-
-        <div className="flex flex-col justify-center items-center p-0 w-85.75 h-50">
-          <img className="w-[345.3px] h-[230.48px]" src={imageHomeHeroSmall} alt="Healthy meals" />
+        <div className="relative z-10flex flex-col justify-center items-center p-0 w-85.75 h-50">
+          <img className="w-[345.3px] h-[230.48px] opacity-100" src={imageHomeHeroSmall} alt="Healthy meals" />
         </div>
       </div>
 

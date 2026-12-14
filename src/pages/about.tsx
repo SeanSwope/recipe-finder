@@ -1,5 +1,7 @@
 import AboutOurMissionSmall from "../assets/images/image-about-our-mission-small.webp";
 // import AboutOurMissionLarge from "../assets/images/image-about-our-mission-large.webp"; 
+import BeyondThePlateImage from "../assets/images/image-about-beyond-the-plate-small.webp";
+// import BeyondThePlateImageLarge from "../assets/images/image-about-beyond-the-plate-large.webp";
 import ArrowBullet from "../assets/images/icon-bullet-point.svg";
 import ReadyToCook from "../components/ready-to-cook";
 
@@ -11,27 +13,28 @@ function AboutPage() {
 
   return ( 
     <>
-    <div className="flex-col gap-10 pr-4 pl-4 pt-10 pb-21">
-      <div className="flex-col p-0 gap-1.5">
-        <div className="w-fit pr-1.5 pl-1.5 pt-0.5 pb-0.5 rounded-md bg-orange-500 text-neutral-900">
-          Our mission
+    <div id="content-section" className="flex flex-col gap-10 pr-4 pl-4 pt-10 pb-21">
+      <div id="text-and-image-section" className="flex flex-col p-0 gap-6">
+        <div id="title-container" className="w-fit pr-1.5 pl-1.5 pt-0.5 pb-0.5 rounded-md bg-orange-500 text-neutral-900">
+          <span id="title">Our mission</span>
         </div>
 
-        <h1>
+        <h1 id="subtitle">
           Help more people cook nourishing meals, more often.
         </h1>
 
-        <div className="flex-col gap-4 text-neutral-800">
-          <p>Healthy Recipe Finder was created to prove that healthy 
+        <div id="description" className="flex flex-col gap-4 text-neutral-800">
+          <p id="description-1">Healthy Recipe Finder was created to prove that healthy 
           eating can be convenient, affordable, and genuinely delicious.</p>
           
-          <p>We showcase quick, whole-food dishes that anyone can master—no 
+          <p id="description-2">We showcase quick, whole-food dishes that anyone can master—no 
           fancy equipment, no ultra-processed shortcuts—just honest 
           ingredients and straightforward steps.</p>
         </div>
       </div>
  
       <img
+      id="our-mission-image"
         src={AboutOurMissionSmall}
         alt="About Our Mission"
         className="rounded-md"
@@ -40,20 +43,20 @@ function AboutPage() {
     
     {/* Why we exist section */}
 
-    <div className="flex-col gap-10 pr-4 pl-4 pt-10 pb-21">
-      <div className="flex-col p-0 gap-1.5">
+    <div id="why-we-exist-section" className="flex flex-col gap-10 px-4 pt-10 pb-21">
+      <div id="why-we-exist-title" className="flex flex-col p-0 gap-1.5">
         <h1>
           Why we exist
         </h1>
 
-        <div className="flex-col gap-4 text-neutral-800">
-          <div className="flex">
-            <div className="w-32 h-32">
+        <div id="why-we-exist-content" className="flex flex-col gap-4 text-neutral-800">
+          <div id="why-we-exist-item-1" className="flex gap-5">
+            <div id="why-we-exist-item-1-arrow" className="w-8 h-8 shrink-0">
               <img src={ArrowBullet} alt="Arrow Bullet" />
             </div>
-            <div>
-              <h2>Cut through the noise.</h2>
-                <div>
+            <div id="why-we-exist-item-1-text">
+              <h4 id="why-we-exist-item-1-heading">Cut through the noise.</h4>
+                <div id="why-we-exist-item-1-description">
                   The internet is bursting with recipes, yet most busy cooks 
                   still default to take-away or packaged foods. We curate a 
                   tight collection of fool-proof dishes so you can skip the 
@@ -61,26 +64,26 @@ function AboutPage() {
                 </div>
             </div>
           </div>
-          <div className="flex">
-            <div className="w-32 h-32">
+          <div id="why-we-exist-item-2" className="flex gap-5">
+            <div id="why-we-exist-item-2-arrow" className="w-8 h-8 shrink-0">
               <img src={ArrowBullet} alt="Arrow Bullet" />
             </div>
-            <div>
-              <h2>Empower home kitchens.</h2>
-              <div>
+            <div id="why-we-exist-item-2-text">
+              <h4 id="why-we-exist-item-2-heading">Empower home kitchens.</h4>
+              <div id="why-we-exist-item-2-description">
                 When you control what goes into your meals, you control how 
                 you feel. Every recipe is built around unrefined ingredients 
                 and ready in about half an hour of active prep.
               </div>
             </div>
           </div>
-          <div className="flex">
-            <div className="w-32 h-32">
+          <div id="why-we-exist-item-3" className="flex gap-5">
+            <div id="why-we-exist-item-3-arrow" className="w-8 h-8 shrink-0">
               <img src={ArrowBullet} alt="Arrow Bullet" />
             </div>
-            <div>
-              <h2>Make healthy look good.</h2>
-              <div>
+            <div id="why-we-exist-item-3-text">
+              <h4 id="why-we-exist-item-3-heading">Make healthy look good.</h4>
+              <div id="why-we-exist-item-3-description">
                 High-resolution imagery shows you exactly what success looks 
                 like—because we eat with our eyes first, and confidence matters.
               </div>
@@ -92,59 +95,53 @@ function AboutPage() {
 
 {/* Our food philosophy section */}
   
-    <div className="flex-col gap-10 pr-4 pl-4 pt-10 pb-21">
-      <div className="flex-col p-0 gap-1.5">
-        <h1>
-          Our food philosophy
-        </h1>
+    <div id="main-section" className="flex flex-col items-start gap-10 py-12 px-4 text-neutral-800">
+      <h2>
+        Our food philosophy
+      </h2>
 
-        <div className="flex-col gap-4 text-neutral-800">
-          <div className="flex">
-            <div className="w-32 h-32">
-              <img src={ArrowBullet} alt="Arrow Bullet" />
-            </div>
-            <div>
-              <h2>Whole ingredients first.</h2>
-                <div>
-                  Fresh produce, grains, legumes, herbs, and quality fats form the 
-  backbone of every recipe.
-                </div>
+      <div id="main-container" className="flex flex-col gap-4">
+        <div id="item-container-1" className="flex gap-5">
+          <div id="item-container-1-arrow" className="w-8 h-8 shrink-0">
+            <img src={ArrowBullet} alt="Arrow Bullet" />
+          </div>
+          <div id="item-container-1-text" className="flex flex-1 flex-col items-start p-0 gap-3">
+            <h4 id="item-container-1-title">Whole ingredients first.</h4>
+              <div id="item-container-1-description">
+                <p>Fresh produce, grains, legumes, herbs, and quality fats form the backbone of every recipe.</p>
+              </div>
+          </div>
+        </div>
+        <div id="item-container-2" className="flex gap-5">
+          <div id="item-container-2-arrow" className="w-8 h-8 shrink-0">
+            <img src={ArrowBullet} alt="Arrow Bullet" />
+          </div>
+          <div id="item-container-2-text" className="flex flex-1 flex-col items-start p-0 gap-3">
+            <h4 id="item-container-2-title">Flavor without compromise.</h4>
+            <div id="item-container-2-description">
+              <p>Spices, citrus, and natural sweetness replace excess salt, sugar, and additives.</p>
             </div>
           </div>
-          <div className="flex">
-            <div className="w-32 h-32">
-              <img src={ArrowBullet} alt="Arrow Bullet" />
-            </div>
-            <div>
-              <h2>Flavor without compromise.</h2>
-              <div>
-                Spices, citrus, and natural sweetness replace excess salt, sugar, 
-  and additives.
-              </div>
+        </div>
+        <div id="item-container-3" className="flex gap-5">
+          <div id="item-container-3-arrow" className="w-8 h-8 shrink-0">
+            <img src={ArrowBullet} alt="Arrow Bullet" />
+          </div>
+          <div id="item-container-3-text" className="flex flex-1 flex-col items-start p-0 gap-3">
+            <h4 id="item-container-3-title">Respect for time.</h4>
+            <div id="item-container-3-description">
+              <p>Weeknight meals should slot into real schedules; weekend cooking can be leisurely but never wasteful.</p>
             </div>
           </div>
-          <div className="flex">
-            <div className="w-32 h-32">
-              <img src={ArrowBullet} alt="Arrow Bullet" />
-            </div>
-            <div>
-              <h2>Respect for time.</h2>
-              <div>
-                Weeknight meals should slot into real schedules; weekend cooking 
-  can be leisurely but never wasteful.
-              </div>
-            </div>
+        </div>
+        <div id="item-container-4" className="flex gap-5">
+          <div id="item-container-4-arrow" className="w-8 h-8 shrink-0">
+            <img src={ArrowBullet} alt="Arrow Bullet" />
           </div>
-          <div className="flex">
-            <div className="w-32 h-32">
-              <img src={ArrowBullet} alt="Arrow Bullet" />
-            </div>
-            <div>
-              <h2>Sustainable choices.</h2>
-              <div>
-                Short ingredient lists cut down on food waste and carbon footprint, 
-  while plant-forward dishes keep things planet-friendly.
-              </div>
+          <div id="item-container-4-text" className="flex flex-1 flex-col items-start p-0 gap-3">
+            <h4 id="item-container-4-title">Sustainable choices.</h4>
+            <div id="item-container-4-description">
+              <p>Short ingredient lists cut down on food waste and carbon footprint, while plant-forward dishes keep things planet-friendly.</p>
             </div>
           </div>
         </div>
@@ -153,18 +150,17 @@ function AboutPage() {
 
 {/* Beyond the plate section */}
   
-    <div className="flex-col gap-10 pr-4 pl-4 pt-10 pb-21">
-      <div className="flex-col p-0 gap-1.5">
-        <h1>
-          Beyond the plate
-        </h1>
-
-        <div className="flex-col gap-4 text-neutral-800">
-          <div>
-            We believe food is a catalyst for community and well-being. 
-  By sharing approachable recipes, we hope to:
+    <div id="beyond-the-plate-section" className="flex flex-col items-start gap-8 py-12 px-4">
+      <div id="beyond-the-plate-text" className="flex flex-col items-start p-0 gap-5">
+        <div id="beyond-the-plate-title">
+          <h2>Beyond the plate</h2>
           </div>
-          <div>
+
+        <div id="beyond-the-plate-description-container" className="flex flex-col justify-center items-center p-0 gap-3 text-neutral-800">
+          <div id="beyond-the-plate-description">
+            We believe food is a catalyst for community and well-being. By sharing approachable recipes, we hope to:
+          </div>
+          <div id="beyond-the-plate-description-list">
             <ul style={ulStyle}>
               <li>Encourage family dinners and social cooking.</li>
               <li>Reduce reliance on single-use packaging and delivery waste.</li>
@@ -173,9 +169,12 @@ function AboutPage() {
           </div>
         </div>
       </div>
+      <div id="beyond-the-plate-image" className="w-85.75 h-[184.41px] full flex justify-center">
+        <img className="rounded-[9.22043px]" src={BeyondThePlateImage} alt="Beyond the plate" />
+      </div>
     </div>
   
-    <div className="container px-4">
+    <div className="flex flex-colcontainer px-4 gap-2.5">
       <ReadyToCook />
     </div>
   </>

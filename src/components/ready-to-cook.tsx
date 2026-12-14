@@ -8,16 +8,16 @@ function ReadyToCook() {
   }
 
   return (
-    <div className="flex flex-col gap-2.5 pr-4 pl-4 pt-12 pb-12 bg-neutral-200 rounded-4xl">
-      <div className="flex flex-col gap-2.5" >
-        <h1 className="text-center">Ready to cook smarter?</h1>
-        <p className="text-center">
+    <div id="call-to-action-section" className="flex flex-col items-center gap-8 py-12 px-4 bg-neutral-200 rounded-2xl">
+      <div id="call-to-action-text" className="flex flex-col items-start p-0 gap-3" >
+        <h2 id="call-to-action-title" className="text-center">Ready to cook smarter?</h2>
+        <p id="call-to-action-subtitle" className="text-center">
           Hit the button, pick a recipe, and get dinner on the table—fast.
         </p>
       </div>
       <button
         type="button"
-        className="mt-4 w-full rounded-lg bg-neutral-900 text-white px-10 py-2 text-center"
+        className="mt-4 rounded-lg bg-neutral-900 text-white px-8 py-4 gap-2.5 text-center"
         onClick={browseRecipes}>
         Browse Recipes
       </button>

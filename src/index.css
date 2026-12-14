@@ -18,7 +18,7 @@
 
 @layer base {
   h1 {
-    @apply text-[40px] leading-[1.2] tracking-[-2px] font-extrabold text-neutral-900;
+    @apply text-[40px] leading-[1.1] tracking-[-2px] font-extrabold text-neutral-900;
     @apply md:text-5xl;
   }
   h1 {
@@ -28,24 +28,24 @@
   }
 
   h2 {
-    @apply font-nunito font-extrabold text-[40px] tracking-[-2px] normal-case;
+    @apply font-nunito font-extrabold text-[40px] tracking-[-2px] leading-[1.2] normal-case;
     @apply md:text-[48px];
   }
   
   h3 {
-    @apply font-nunito font-bold text-[32px] tracking-[-1px] normal-case;
+    @apply font-nunito font-bold text-[32px] tracking-[-1px] leading-[1.3] normal-case;
   }
   
   h4 {
-    @apply font-nunito font-bold text-[24px] tracking-[-1px] normal-case;
+    @apply font-nunito font-bold text-[24px] tracking-[-1px] leading-[1.3] normal-case;
   }
   
   h5 {
-    @apply font-nunito font-bold text-[20px] tracking-[-0.5px] normal-case;
+    @apply font-nunito font-bold text-[20px] tracking-[-0.5px] leading-[1.4] normal-case;
   }
   
   p {
-    @apply font-nunito-sans font-medium text-[20px] tracking-[-0.4px] normal-case;
+    @apply font-nunito-sans font-medium text-[20px] tracking-[-0.4px] leading-[1.5] normal-case;
   }
 }
 
