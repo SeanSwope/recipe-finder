@@ -1,4 +1,4 @@
-import { Link, useNavigate } from "react-router";
+import { Link, useNavigate, useParams } from "react-router";
 import type { Recipe } from "../types/recipe";
 import ImageLoader from "../utils/image-loader";
 import cookTimeIcon from '../assets/images/icon-cook-time.svg';
@@ -10,22 +10,29 @@ import RecipeCard from "../components/recipe-card";
 // currentRecipe={currentRecipe} setCurrentRecipe={setCurrentRecipe} items={recipes}
 export default function RecipeDetails({currentRecipeId, setCurrentRecipeId, items}:{currentRecipeId: number, setCurrentRecipeId: (id: number) => void, items: Recipe[]}) {
   const navigate = useNavigate();
-  const recipeItem = items.find(item => item.id === currentRecipeId) as Recipe;
-  const filteredRecipeList = items.filter((recipe) => recipe.id !== currentRecipeId).slice(0, 3);
+  const { id } = useParams<{ id: string }>();
+  const routeRecipeId = id ? Number(id) : currentRecipeId;
+  const recipeItem = items.find(item => item.id === routeRecipeId);
+
+  /* Show error message if recipe not found */
+  if (!recipeItem) {
+    return (
+      <div id="content-container" className="px-4 py-12">
+        <h1>Recipe not found</h1>
+      </div>
+    );
+  }
+
+  const filteredRecipeList = items.filter((recipe) => recipe.id !== recipeItem.id).slice(0, 3);
   const imageSrc = ImageLoader.resolve(recipeItem.image.small);
 
   const handleRecipeSelect = (id: number) => {
     setCurrentRecipeId(id);
-    navigate(`/recipe/${id}`, { state: { id } });
+    navigate(`/recipe/${id}`);
   };
 
-  /* Show error message if recipe not found */
-  if (!recipeItem) {
-    return (<div><div>Recipe not found</div></div>);
-  }
-
   return (
-    <main id="content-container" className="flex flex-col items-start px-4 py-12">
+    <article id="content-container" className="flex flex-col items-start px-4 py-12">
       <article id="recipe-details" className="flex flex-col items-start px-0 pt-0 pb-12 gap-4">
         <nav id="breadcrumbs" aria-label="Breadcrumb" className="flex justify-center items-center p-0 gap-1.5">
 
@@ -111,6 +118,6 @@ export default function RecipeDetails({currentRecipeId, setCurrentRecipeId, item
           ))}
         </div>
       </article>
-    </main>
+    </article>
   )
 }
