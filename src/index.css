@@ -45,7 +45,7 @@
   }
   
   p {
-    @apply font-nunito-sans font-medium text-[20px] tracking-[-0.4px] leading-[1.5] normal-case;
+    @apply font-nunito-sans font-medium text-[20px] tracking-[-0.4px] leading-normal normal-case;
   }
 }
 

@@ -42,7 +42,7 @@ function HomePage() {
           <button
             id="hero-button"
             type="button"
-            className="flex items-center py-4 px-8 rounded-[10px] bg-neutral-900 text-white text-center"
+            className="flex items-center py-4 px-8 rounded-[10px] bg-neutral-900 text-white text-center transition-colors duration-200 hover:bg-neutral-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900 focus-visible:ring-offset-2 active:bg-neutral-950"
             onClick={browseRecipes}>
             Start exploring
           </button>   

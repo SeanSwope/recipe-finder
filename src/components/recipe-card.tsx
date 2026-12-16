@@ -44,7 +44,7 @@ function RecipeCard({ item, viewRecipe }: { item: Recipe, viewRecipe: (id: numbe
       <button
         id="view-recipe-button"
         type="button"
-        className="w-full rounded-[999px] bg-neutral-900 text-neutral-0 px-8 py-2.5 text-center"
+        className="w-full rounded-[999px] bg-neutral-900 text-neutral-0 px-8 py-2.5 text-center transition-colors duration-200 hover:bg-neutral-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900 focus-visible:ring-offset-2 active:bg-neutral-950"
         onClick={onViewRecipeClick}>
         View Recipe
       </button>

@@ -26,7 +26,7 @@ function NavBar() {
 
         <button
           type="button"
-          className="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-neutral-300 lg:hidden"
+          className="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-neutral-300 transition-colors duration-200 hover:bg-neutral-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900 focus-visible:ring-offset-2 active:bg-neutral-500 lg:hidden"
           aria-label={isMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
           aria-expanded={isMenuOpen}
           aria-controls="mobile-navigation"
@@ -64,7 +64,7 @@ function NavBar() {
             </ul>
             <button
               type="button"
-              className="mt-4 w-full rounded-lg bg-black text-white px-10 py-2 text-center"
+              className="mt-4 w-full rounded-lg bg-black text-white px-10 py-2 text-center transition-colors duration-200 hover:bg-neutral-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900 focus-visible:ring-offset-2 active:bg-neutral-950"
               onClick={browseRecipes}>
               Browse Recipes
             </button>

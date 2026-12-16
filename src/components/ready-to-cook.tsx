@@ -17,7 +17,7 @@ function ReadyToCook() {
       </div>
       <button
         type="button"
-        className="mt-4 rounded-lg bg-neutral-900 text-white px-8 py-4 gap-2.5 text-center"
+        className="mt-4 rounded-lg bg-neutral-900 text-white px-8 py-4 gap-2.5 text-center transition-colors duration-200 hover:bg-neutral-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900 focus-visible:ring-offset-2 active:bg-neutral-950"
         onClick={browseRecipes}>
         Browse Recipes
       </button>
