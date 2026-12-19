@@ -13,7 +13,6 @@ import NavBar from './components/navbar';
 function App() {
 	const [recipes, setRecipes] = useState<Recipe[]>(recipeList as Recipe[]);
 	const [loaded, setLoaded] = useState(false);
-  const [selectedRecipeId, setSelectedRecipeId] = useState<number>(-1);
   const location = useLocation();
   const mainContentRef = useRef<HTMLElement | null>(null);
 
@@ -54,10 +53,10 @@ function App() {
 					<Routes>
 						<Route path='/' element={<HomePage />} />
 						<Route path='/about' element={<AboutPage />} />
-						<Route path='/recipes' element={<RecipesPage items={recipes} setSelectedRecipeId={setSelectedRecipeId} />} />
+						<Route path='/recipes' element={<RecipesPage items={recipes} />} />
 						<Route 
               path='/recipe/:id' 
-              element={<RecipeDetails currentRecipeId={selectedRecipeId} setCurrentRecipeId={setSelectedRecipeId} items={recipes} />}
+              element={<RecipeDetails items={recipes} />}
             />
 					</Routes>
 				)}

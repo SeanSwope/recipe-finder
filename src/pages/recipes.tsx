@@ -1,5 +1,4 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { useNavigate } from 'react-router';
 import RecipeCard from '../components/recipe-card';
 import chevronDownIcon from '../assets/images/icon-chevron-down.svg';
 import searchIcon from '../assets/images/icon-search.svg';
@@ -8,9 +7,8 @@ import type { Recipe } from '../types/recipe';
 const prepTimeOptions = ['0 minutes', '5 minutes', '10 minutes'];
 const cookTimeOptions = ['0 minutes', '5 minutes', '10 minutes','15 minutes', '20 minutes'];
 
-function RecipesPage({ items, setSelectedRecipeId }: { items: Recipe[], setSelectedRecipeId: (id: number) => void }) {
+function RecipesPage({ items }: { items: Recipe[] }) {
   const [searchQuery, setSearchQuery] = useState('');
-  const navigate = useNavigate();
   const filtersRef = useRef<HTMLDivElement | null>(null);
   const [isPrepTimeDropdownOpen, setIsPrepTimeDropdownOpen] = useState(false);
   const [isCookTimeDropdownOpen, setIsCookTimeDropdownOpen] = useState(false);
@@ -69,11 +67,6 @@ function RecipesPage({ items, setSelectedRecipeId }: { items: Recipe[], setSelec
       document.removeEventListener('mousedown', handleClickOutside);
     };
   }, []);
-
-  const handleRecipeSelect = (id: number) => {
-    setSelectedRecipeId(id);
-    navigate(`/recipe/${id}`, { state: { id } });
-  };
 
   return (
     <div id="recipes-page" className="relative flex w-full flex-col items-start bg-nuetral-100">
@@ -191,6 +184,7 @@ function RecipesPage({ items, setSelectedRecipeId }: { items: Recipe[], setSelec
           <img
             src={searchIcon}
             alt="Search"
+            aria-hidden="true"
             className="absolute left-4 top-1/2 h-5 -translate-y-1/2"
           />
           <input
@@ -202,9 +196,13 @@ function RecipesPage({ items, setSelectedRecipeId }: { items: Recipe[], setSelec
           />
         </div>
 
-        {recipes.map((item) => (
-          <RecipeCard key={item.id} item={item} viewRecipe={handleRecipeSelect} />
-        ))}
+        <ul className="flex w-full flex-col items-start gap-6">
+          {recipes.map((item) => (
+            <li key={item.id} className="w-full">
+              <RecipeCard item={item} />
+            </li>
+          ))}
+        </ul>
       </div>
 
 

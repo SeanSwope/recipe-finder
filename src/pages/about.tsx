@@ -13,15 +13,15 @@ function AboutPage() {
 
   return ( 
     <>
-    <div id="content-section" className="flex flex-col gap-10 pr-4 pl-4 pt-10 pb-21">
+    <section id="content-section" className="flex flex-col gap-10 pr-4 pl-4 pt-10 pb-21">
       <div id="text-and-image-section" className="flex flex-col p-0 gap-6">
         <div id="title-container" className="w-fit pr-1.5 pl-1.5 pt-0.5 pb-0.5 rounded-md bg-orange-500 text-neutral-900">
           <span id="title">Our mission</span>
         </div>
 
-        <h1 id="subtitle">
+        <h2 id="subtitle">
           Help more people cook nourishing meals, more often.
-        </h1>
+        </h2>
 
         <div id="description" className="flex flex-col gap-4 text-neutral-800">
           <p id="description-1">Healthy Recipe Finder was created to prove that healthy 
@@ -39,20 +39,20 @@ function AboutPage() {
         alt="About Our Mission"
         className="rounded-md"
       />
-    </div>
+    </section>
     
     {/* Why we exist section */}
 
-    <div id="why-we-exist-section" className="flex flex-col gap-10 px-4 pt-10 pb-21">
+    <section id="why-we-exist-section" className="flex flex-col gap-10 px-4 pt-10 pb-21">
       <div id="why-we-exist-title" className="flex flex-col p-0 gap-1.5">
-        <h1>
+        <h2>
           Why we exist
-        </h1>
+        </h2>
 
         <div id="why-we-exist-content" className="flex flex-col gap-4 text-neutral-800">
           <div id="why-we-exist-item-1" className="flex gap-5">
             <div id="why-we-exist-item-1-arrow" className="w-8 h-8 shrink-0">
-              <img src={ArrowBullet} alt="Arrow Bullet" />
+              <img src={ArrowBullet} alt="" aria-hidden="true" />
             </div>
             <div id="why-we-exist-item-1-text">
               <h4 id="why-we-exist-item-1-heading">Cut through the noise.</h4>
@@ -66,7 +66,7 @@ function AboutPage() {
           </div>
           <div id="why-we-exist-item-2" className="flex gap-5">
             <div id="why-we-exist-item-2-arrow" className="w-8 h-8 shrink-0">
-              <img src={ArrowBullet} alt="Arrow Bullet" />
+              <img src={ArrowBullet} alt="" aria-hidden="true" />
             </div>
             <div id="why-we-exist-item-2-text">
               <h4 id="why-we-exist-item-2-heading">Empower home kitchens.</h4>
@@ -79,7 +79,7 @@ function AboutPage() {
           </div>
           <div id="why-we-exist-item-3" className="flex gap-5">
             <div id="why-we-exist-item-3-arrow" className="w-8 h-8 shrink-0">
-              <img src={ArrowBullet} alt="Arrow Bullet" />
+              <img src={ArrowBullet} alt="" aria-hidden="true" />
             </div>
             <div id="why-we-exist-item-3-text">
               <h4 id="why-we-exist-item-3-heading">Make healthy look good.</h4>
@@ -91,11 +91,11 @@ function AboutPage() {
           </div>
         </div>
       </div>
-    </div>
+    </section>
 
 {/* Our food philosophy section */}
   
-    <div id="main-section" className="flex flex-col items-start gap-10 py-12 px-4 text-neutral-800">
+    <section id="main-section" className="flex flex-col items-start gap-10 py-12 px-4 text-neutral-800">
       <h2>
         Our food philosophy
       </h2>
@@ -103,7 +103,7 @@ function AboutPage() {
       <div id="main-container" className="flex flex-col gap-4">
         <div id="item-container-1" className="flex gap-5">
           <div id="item-container-1-arrow" className="w-8 h-8 shrink-0">
-            <img src={ArrowBullet} alt="Arrow Bullet" />
+            <img src={ArrowBullet} alt="" aria-hidden="true" />
           </div>
           <div id="item-container-1-text" className="flex flex-1 flex-col items-start p-0 gap-3">
             <h4 id="item-container-1-title">Whole ingredients first.</h4>
@@ -114,7 +114,7 @@ function AboutPage() {
         </div>
         <div id="item-container-2" className="flex gap-5">
           <div id="item-container-2-arrow" className="w-8 h-8 shrink-0">
-            <img src={ArrowBullet} alt="Arrow Bullet" />
+            <img src={ArrowBullet} alt="" aria-hidden="true" />
           </div>
           <div id="item-container-2-text" className="flex flex-1 flex-col items-start p-0 gap-3">
             <h4 id="item-container-2-title">Flavor without compromise.</h4>
@@ -125,7 +125,7 @@ function AboutPage() {
         </div>
         <div id="item-container-3" className="flex gap-5">
           <div id="item-container-3-arrow" className="w-8 h-8 shrink-0">
-            <img src={ArrowBullet} alt="Arrow Bullet" />
+            <img src={ArrowBullet} alt="" aria-hidden="true" />
           </div>
           <div id="item-container-3-text" className="flex flex-1 flex-col items-start p-0 gap-3">
             <h4 id="item-container-3-title">Respect for time.</h4>
@@ -136,7 +136,7 @@ function AboutPage() {
         </div>
         <div id="item-container-4" className="flex gap-5">
           <div id="item-container-4-arrow" className="w-8 h-8 shrink-0">
-            <img src={ArrowBullet} alt="Arrow Bullet" />
+            <img src={ArrowBullet} alt="" aria-hidden="true" />
           </div>
           <div id="item-container-4-text" className="flex flex-1 flex-col items-start p-0 gap-3">
             <h4 id="item-container-4-title">Sustainable choices.</h4>
@@ -146,11 +146,11 @@ function AboutPage() {
           </div>
         </div>
       </div>
-    </div>
+    </section>
 
-{/* Beyond the plate section */}
+    {/* Beyond the plate section */}
   
-    <div id="beyond-the-plate-section" className="flex flex-col items-start gap-8 py-12 px-4">
+    <section id="beyond-the-plate-section" className="flex flex-col items-start gap-8 py-12 px-4">
       <div id="beyond-the-plate-text" className="flex flex-col items-start p-0 gap-5">
         <div id="beyond-the-plate-title">
           <h2>Beyond the plate</h2>
@@ -172,7 +172,7 @@ function AboutPage() {
       <div id="beyond-the-plate-image" className="w-85.75 h-[184.41px] full flex justify-center">
         <img className="rounded-[9.22043px]" src={BeyondThePlateImage} alt="Beyond the plate" />
       </div>
-    </div>
+    </section>
   
     <div className="flex flex-colcontainer px-4 gap-2.5">
       <ReadyToCook />
