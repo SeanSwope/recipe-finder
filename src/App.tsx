@@ -32,15 +32,24 @@ function App() {
 	}, []);
 
   useEffect(() => {
-    mainContentRef.current?.scrollTo(0, 0);
-  }, [location.pathname]);
+    mainContentRef.current?.scrollTo(0, 0);   
+
+    if (!loaded) {
+      return;
+    }
+    const skipToContent = mainContentRef.current?.querySelector<HTMLAnchorElement>('#skip-to-main-content');
+    if (skipToContent) {
+      skipToContent.setAttribute('tabindex', '-1');
+      skipToContent.focus({ preventScroll: true });
+    }
+  }, [location.pathname, loaded]);
 
 	return (
 		<div className='h-dvh flex flex-col bg-neutral-100'>
 			<header className='container'>
 				<NavBar />
 			</header>
-			<main ref={mainContentRef} className='min-h-0 flex-1 overflow-y-auto'>
+			<main id="main-content" ref={mainContentRef} className='min-h-0 flex-1 overflow-y-auto'>
 				{loaded && (
 					<Routes>
 						<Route path='/' element={<HomePage />} />

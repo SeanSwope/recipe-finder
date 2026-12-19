@@ -71,6 +71,10 @@ function NavBar() {
           </nav>
         </>
       )}
+
+      <a id="skip-to-main-content" href="#main-content" className="sr-only focus:not-sr-only">
+        Skip to main content
+      </a>
     </>
    );
 }
