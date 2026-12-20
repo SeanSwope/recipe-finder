@@ -7,14 +7,24 @@ import ImageLoader from '../utils/image-loader';
 
 function RecipeCard({ item }: { item: Recipe }) {
 
-  const imageSrc = ImageLoader.resolve(item.image.small);
+  const imageSrcSmall = ImageLoader.resolve(item.image.small);
+  const imageSrcLarge = ImageLoader.resolve(item.image.large) ?? imageSrcSmall;
+
+  // console.log(imageSrcSmall, imageSrcLarge);
 
   return ( 
 
     <article id="recipe-item" className="flex flex-col items-start p-2 gap-4 w-full bg-neutral-0 border border-neutral-200 shadow-[0px_8px_16px_-9px_rgba(22,58,52,0.16)] rounded-2.5">
       <div id="recipe-top" className="flex flex-col items-start p-0 gap-4 w-full">
         <div id="recipe-thumbnail" className="flex flex-col justify-center items-center p-0 gap-2.5 w-full rounded-[10px]">
-          <img id="recipe-thumbnail-img" src={imageSrc} alt={`Prepared ${item.title}`} className="w-full rounded-[10px]" />
+          <picture id="recipe-thumbnail-img" className="w-full h-autorounded-[10px]">
+            <source className="opacity-100" media="(min-width: 768px)" srcSet={imageSrcLarge} />
+            <img
+              className="block w-full aspect-3/2 object-cover opacity-100"
+              src={imageSrcSmall}
+              alt={`Prepared ${item.title}`}
+            />          
+          </picture>
         </div>
 
         <div id="recipe-info" className="flex flex-col items-start py-0 px-2 gap-4 w-full">

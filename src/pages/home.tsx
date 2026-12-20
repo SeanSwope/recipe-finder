@@ -1,8 +1,8 @@
 import { Link } from 'react-router';
 import imageHomeHeroSmall from '../assets/images/image-home-hero-small.webp';
-// import imageHomeHeroLarge from '../assets/images/image-home-hero-large.webp';
-import imageBuiltForRealLife from '../assets/images/image-home-real-life-small.webp';
-// import imageBuiltForRealLifeLarge from '../assets/images/image-home-real-life-large.webp';
+import imageHomeHeroLarge from '../assets/images/image-home-hero-large.webp';
+import imageBuiltForRealLifeSmall from '../assets/images/image-home-real-life-small.webp';
+import imageBuiltForRealLifeLarge from '../assets/images/image-home-real-life-large.webp';
 import imageWholeFoodRecipes from '../assets/images/icon-whole-food-recipes.svg';
 import imageMinimumFuss from '../assets/images/icon-minimum-fuss.svg';
 import imageSearchInSeconds from '../assets/images/icon-search-in-seconds.svg';
@@ -41,8 +41,15 @@ function HomePage() {
             Start exploring
           </Link>
         </div>
-        <div className="relative z-10flex flex-col justify-center items-center p-0 w-85.75 h-50">
-          <img className="w-[345.3px] h-[230.48px] opacity-100" src={imageHomeHeroSmall} alt="Healthy meals" />
+        <div className="relative z-10flex flex-col justify-center items-center p-0 w-full aspect-3/2">
+          <picture>
+            <source className="opacity-100 w-full" media="(min-width: 768px)" srcSet={imageHomeHeroLarge} />
+            <img
+              className="block aspect-3/2 w-full object-cover opacity-100"
+              src={imageHomeHeroSmall}
+              alt="A woman preparing vegetables in her kitchen."
+            />
+          </picture>
         </div>
       </section>
 
@@ -90,8 +97,15 @@ function HomePage() {
             we've got you covered.</p>
           </div>
         </div>
-        <div id="real-life-image" className="flex flex-col justify-center items-center p-0 g-[5.4px] h-[243.07px] rounded-[9.78253px]">
-          <img src={imageBuiltForRealLife} alt="Built for real life" className="w-[381.89px] h-[254.63px]" />
+        <div id="real-life-image" className="flex flex-col justify-center items-center p-0 g-[5.4px] w-full aspect-3/2 rounded-[9.78253px]">
+          <picture>
+            <source media="(min-width: 768px)" srcSet={imageBuiltForRealLifeLarge} />
+            <img
+              src={imageBuiltForRealLifeSmall}
+              alt="A person chopping fresh vegetables on a cutting board."
+              className="block aspect-3/2 w-full object-cover opacity-100"
+            />
+          </picture>
         </div>
       </section>
 

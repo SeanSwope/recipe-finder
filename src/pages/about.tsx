@@ -1,7 +1,7 @@
 import AboutOurMissionSmall from "../assets/images/image-about-our-mission-small.webp";
-// import AboutOurMissionLarge from "../assets/images/image-about-our-mission-large.webp"; 
-import BeyondThePlateImage from "../assets/images/image-about-beyond-the-plate-small.webp";
-// import BeyondThePlateImageLarge from "../assets/images/image-about-beyond-the-plate-large.webp";
+import AboutOurMissionLarge from "../assets/images/image-about-our-mission-large.webp"; 
+import BeyondThePlateImageSmall from "../assets/images/image-about-beyond-the-plate-small.webp";
+import BeyondThePlateImageLarge from "../assets/images/image-about-beyond-the-plate-large.webp";
 import ArrowBullet from "../assets/images/icon-bullet-point.svg";
 import ReadyToCook from "../components/ready-to-cook";
 
@@ -33,12 +33,13 @@ function AboutPage() {
         </div>
       </div>
  
-      <img
-      id="our-mission-image"
-        src={AboutOurMissionSmall}
-        alt="About Our Mission"
-        className="rounded-md"
-      />
+      <picture id="our-mission-image" className="block aspect-3/2 w-full object-cover opacity-100 roundeds-md">
+        <source className="opacity-100 w-full" media="(min-width: 768px)" srcSet={AboutOurMissionLarge} />
+        <img
+          src={AboutOurMissionSmall}
+          alt="About Our Mission"
+        />      
+      </picture>
     </section>
     
     {/* Why we exist section */}
@@ -169,8 +170,16 @@ function AboutPage() {
           </div>
         </div>
       </div>
-      <div id="beyond-the-plate-image" className="w-85.75 h-[184.41px] full flex justify-center">
-        <img className="rounded-[9.22043px]" src={BeyondThePlateImage} alt="Beyond the plate" />
+      <div id="beyond-the-plate-image" className="w-full flex justify-center">
+        <picture className="block aspect-3/2 w-full object-cover opacity-100 roundeds-md">
+          <source className="opacity-100 w-full" media="(min-width: 768px)" srcSet={BeyondThePlateImageLarge} />
+          <img
+            src={BeyondThePlateImageSmall}
+            alt="Beyond the plate."
+          />
+        </picture>
+
+
       </div>
     </section>
   

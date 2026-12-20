@@ -1,5 +1,5 @@
 class ImageLoader {
-  private static recipeImageMap = import.meta.glob('../assets/images/*.{webp,png,jpg,jpeg,svg}', {
+  private static recipeImageMap = import.meta.glob('../assets/images/*.webp', {
     eager: true,
     import: 'default',
   }) as Record<string, string>;
