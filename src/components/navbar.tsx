@@ -38,7 +38,7 @@ function NavBar() {
 
       <Link
         to="/recipes"
-        className="hidden lg:block w-38 h-12 rounded-lg bg-neutral-900 text-white py-3 px-4 gap-2.5 text-center transition-colors duration-200 hover:bg-neutral-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900 focus-visible:ring-offset-2 active:bg-neutral-950"
+        className="hidden lg:block w-38 h-12 rounded-lg bg-neutral-900 text-white py-3 px-4 text-center transition-colors duration-200 hover:bg-neutral-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900 focus-visible:ring-offset-2 active:bg-neutral-950"
       >
         Browse Recipes
       </Link>

@@ -11,17 +11,15 @@ function ReadyToCook() {
         aria-hidden="true"
         className="absolute -right-12 -top-12.5 lg:-top-8
               h-auto w-[171.78px] max-w-none
-              opacity-100 hidden md:block
-               z-0"/>
+              hidden md:block z-0"/>
         <img
           src={imageForkSquiggle}
           alt=""
           aria-hidden="true"
           className="absolute -left-12 -bottom-12 lg:-bottom-8
                 h-auto w-[179.13px] max-w-none
-                opacity-100 hidden md:block
-                z-0"/>
-      <div id="call-to-action-text" className="flex flex-col items-start p-0 gap-3 z-100" >
+                hidden md:block z-0"/>
+      <div id="call-to-action-text" className="flex flex-col items-start gap-3 z-100" >
         <h2 id="call-to-action-title" className="text-center">Ready to cook smarter?</h2>
         <p id="call-to-action-subtitle" className="text-center">
           Hit the button, pick a recipe, and get dinner on the table—fast.

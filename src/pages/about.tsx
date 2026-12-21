@@ -14,7 +14,7 @@ function AboutPage() {
   return ( 
     <>
     <section id="content-section" className="grid grid-cols-1 lg:grid-cols-2 gap-10 px-4 pt-10 pb-21">
-      <div id="text-and-image-section" className="flex flex-col p-0 gap-6">
+      <div id="text-and-image-section" className="flex flex-col gap-6">
         <div id="title-container" className="w-fit pr-1.5 pl-1.5 py-0.5 rounded-md bg-orange-500 text-neutral-900">
           <span id="title">Our mission</span>
         </div>
@@ -105,7 +105,7 @@ function AboutPage() {
           <div id="item-container-1-arrow" className="w-8 h-8 shrink-0">
             <img src={ArrowBullet} alt="" aria-hidden="true" />
           </div>
-          <div id="item-container-1-text" className="flex flex-1 flex-col items-start p-0 gap-3">
+          <div id="item-container-1-text" className="flex flex-1 flex-col items-start gap-3">
             <h4 id="item-container-1-title">Whole ingredients first.</h4>
               <div id="item-container-1-description">
                 <p>Fresh produce, grains, legumes, herbs, and quality fats form the backbone of every recipe.</p>
@@ -116,7 +116,7 @@ function AboutPage() {
           <div id="item-container-2-arrow" className="w-8 h-8 shrink-0">
             <img src={ArrowBullet} alt="" aria-hidden="true" />
           </div>
-          <div id="item-container-2-text" className="flex flex-1 flex-col items-start p-0 gap-3">
+          <div id="item-container-2-text" className="flex flex-1 flex-col items-start gap-3">
             <h4 id="item-container-2-title">Flavor without compromise.</h4>
             <div id="item-container-2-description">
               <p>Spices, citrus, and natural sweetness replace excess salt, sugar, and additives.</p>
@@ -127,7 +127,7 @@ function AboutPage() {
           <div id="item-container-3-arrow" className="w-8 h-8 shrink-0">
             <img src={ArrowBullet} alt="" aria-hidden="true" />
           </div>
-          <div id="item-container-3-text" className="flex flex-1 flex-col items-start p-0 gap-3">
+          <div id="item-container-3-text" className="flex flex-1 flex-col items-start gap-3">
             <h4 id="item-container-3-title">Respect for time.</h4>
             <div id="item-container-3-description">
               <p>Weeknight meals should slot into real schedules; weekend cooking can be leisurely but never wasteful.</p>
@@ -138,7 +138,7 @@ function AboutPage() {
           <div id="item-container-4-arrow" className="w-8 h-8 shrink-0">
             <img src={ArrowBullet} alt="" aria-hidden="true" />
           </div>
-          <div id="item-container-4-text" className="flex flex-1 flex-col items-start p-0 gap-3">
+          <div id="item-container-4-text" className="flex flex-1 flex-col items-start gap-3">
             <h4 id="item-container-4-title">Sustainable choices.</h4>
             <div id="item-container-4-description">
               <p>Short ingredient lists cut down on food waste and carbon footprint, while plant-forward dishes keep things planet-friendly.</p>
@@ -151,12 +151,12 @@ function AboutPage() {
     {/* Beyond the plate section */}
   
     <section id="beyond-the-plate-section" className="grid grid-cols-1 lg:grid-cols-2 items-start gap-8 py-12 px-4">
-      <div id="beyond-the-plate-text" className="flex flex-col items-start p-0 gap-5">
+      <div id="beyond-the-plate-text" className="flex flex-col items-start gap-5">
         <div id="beyond-the-plate-title">
           <h2>Beyond the plate</h2>
           </div>
 
-        <div id="beyond-the-plate-description-container" className="flex flex-col justify-start items-start p-0 gap-3 text-neutral-800">
+        <div id="beyond-the-plate-description-container" className="flex flex-col justify-start items-start gap-3 text-neutral-800">
           <div id="beyond-the-plate-description">
             We believe food is a catalyst for community and well-being. By sharing approachable recipes, we hope to:
           </div>
@@ -170,8 +170,8 @@ function AboutPage() {
         </div>
       </div>
       <div id="beyond-the-plate-image" className="w-full flex justify-center">
-        <picture className="block aspect-3/2 w-full object-cover opacity-100 roundeds-md">
-          <source className="opacity-100 w-full" media="(min-width: 768px)" srcSet={BeyondThePlateImageLarge} />
+        <picture className="block aspect-3/2 w-full object-cover rounded-md">
+          <source className="w-full" media="(min-width: 768px)" srcSet={BeyondThePlateImageLarge} />
           <img
             src={BeyondThePlateImageSmall}
             alt="Beyond the plate."
@@ -180,7 +180,7 @@ function AboutPage() {
       </div>
     </section>
   
-    <div className="flex flex-colcontainer px-4 gap-2.5">
+    <div className="flex flex-col px-4 gap-2.5">
       <ReadyToCook />
     </div>
   </>

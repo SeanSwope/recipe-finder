@@ -44,8 +44,8 @@ function App() {
   }, [location.pathname, loaded]);
 
 	return (
-		<div className='h-dvh flex flex-col bg-neutral-100'>
-			<header className='container'>
+		<div className='h-dvh w-full flex flex-col justify-stretch bg-neutral-100'>
+			<header className='w-full'>
 				<NavBar />
 			</header>
 			<main id="main-content" ref={mainContentRef} className='min-h-0 flex-1 overflow-y-auto'>

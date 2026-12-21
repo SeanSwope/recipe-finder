@@ -27,8 +27,8 @@ export default function RecipeDetails({items}:{items: Recipe[]}) {
 
   return (
     <article id="content-container" className="flex flex-col items-start px-4 py-12">
-      <article id="recipe-details" className="flex flex-col items-start px-0 pt-0 pb-12 gap-4">
-        <nav id="breadcrumbs" aria-label="Breadcrumb" className="flex justify-center items-center p-0 gap-1.5">
+      <article id="recipe-details" className="flex flex-col w-full px-0 pt-0 pb-12 gap-4">
+        <nav id="breadcrumbs" aria-label="Breadcrumb" className="flex justify-center items-center gap-1.5">
 
           <Link id="breadcrumb-link" to="/recipes">
             <span>
@@ -44,37 +44,37 @@ export default function RecipeDetails({items}:{items: Recipe[]}) {
             {recipeItem.title}
           </span>
         </nav>
-        <div id="recipe-content" className="grid grid-cols-1 lg:grid-cols-2 items-start p-0 gap-10">
+        <div id="recipe-content" className="grid grid-cols-1 lg:grid-cols-2 w-full gap-10">
           <img id="recipe-thumbnail-img" src={imageSrc} alt={`Prepared ${recipeItem.title}`} className="w-full h-auto rounded-[10px]" />
-          <div id="recipe-info" className="flex flex-col items-start p-0 gap-5">
+          <div id="recipe-info" className="flex flex-col items-start gap-5">
             <h1 id="recipe-name">
               {recipeItem.title}
             </h1>
             <p id="recipe-description">
               {recipeItem.overview}
             </p>
-            <div id="details-container" className="flex flex-wrap items-center content-center p-0 gap-x-4 gap-y-2">
-              <div id="servings-container" className="flex justify-center items-center p-0 gap-2 rounded-0">
+            <div id="details-container" className="flex flex-wrap items-center content-center gap-x-4 gap-y-2">
+              <div id="servings-container" className="flex justify-center items-center gap-2">
                 <img id="user" src={servingsIcon} alt="" aria-hidden="true" />
                 <p id="servings">Servings: {recipeItem.servings}</p>
               </div>
-              <div id="prep-container" className="flex justify-center items-center p-0 gap-2 rounded-0">
+              <div id="prep-container" className="flex justify-center items-center gap-2">
                 <img id="timer" src={prepTimeIcon} alt="" aria-hidden="true" />
                 <p id="prep-time">Prep: {recipeItem.prepMinutes} mins</p>
               </div>
-              <div id="cook-container" className="flex justify-center items-center p-0 gap-2">
+              <div id="cook-container" className="flex justify-center items-center gap-2">
                 <img id="food-3" src={cookTimeIcon} alt="" aria-hidden="true" />
                 <p id="cook-time">Cook: {recipeItem.cookMinutes} mins</p>
               </div>
             </div>
-            <section id="ingredients-section" aria-labelledby="ingredients-title" className="flex flex-col items-start w-full p-0 gap-4">
+            <section id="ingredients-section" aria-labelledby="ingredients-title" className="flex flex-col items-start w-full gap-4">
               <h2 id="ingredients-title">
                 Ingredients
               </h2>
-              <ul id="ingredients-list" className="flex flex-col items-start w-full p-0 gap-2">
+              <ul id="ingredients-list" className="flex flex-col items-start w-full gap-2">
                 {recipeItem.ingredients.map((item, index) => (
-                  <li key={index} id={index === 0 ? "ingredient-item" : `ingredient-item-${index + 1}`} className="flex items-start w-full p-0 gap-2">
-                    <img id={index === 0 ? "ingredient-text" : `ingredient-text-${index + 1}`} src={ArrowBullet} alt="" aria-hidden="true" className="flex items-center w-6 h-6 shrink-0 p-0 gap-2"/>
+                  <li key={index} id={index === 0 ? "ingredient-item" : `ingredient-item-${index + 1}`} className="flex items-start w-full gap-2">
+                    <img id={index === 0 ? "ingredient-text" : `ingredient-text-${index + 1}`} src={ArrowBullet} alt="" aria-hidden="true" className="flex items-center w-6 h-6 shrink-0 gap-2"/>
                     <p id={index === 0 ? "ingredient-text" : `ingredient-text-${index + 1}`}>
                       {item}
                     </p>
@@ -82,14 +82,14 @@ export default function RecipeDetails({items}:{items: Recipe[]}) {
                 ))}
               </ul>
             </section>
-            <section id="instructions-section" aria-labelledby="instructions-title" className="flex flex-col items-start w-full p-0 gap-4">
+            <section id="instructions-section" aria-labelledby="instructions-title" className="flex flex-col items-start w-full gap-4">
               <h2 id="instructions-title">
                 Instructions
               </h2>
-              <ol id="instructions-list" className="flex flex-col items-start w-full p-0 gap-2">
+              <ol id="instructions-list" className="flex flex-col items-start w-full gap-2">
                 {recipeItem.instructions.map((item, index) => (
-                  <li key={index} id={index === 0 ? "instruction-item" : `instruction-item-${index + 1}`} className="flex items-start w-full shrink-0 p-0 gap-2">
-                    <img id={index === 0 ? "instruction-text" : `instruction-text-${index + 1}`} src={ArrowBullet} alt="" aria-hidden="true" className="flex items-center w-6 h-6 shrink-0 p-0 gap-2" />
+                  <li key={index} id={index === 0 ? "instruction-item" : `instruction-item-${index + 1}`} className="flex items-start w-full shrink-0 gap-2">
+                    <img id={index === 0 ? "instruction-text" : `instruction-text-${index + 1}`} src={ArrowBullet} alt="" aria-hidden="true" className="flex items-center w-6 h-6 shrink-0 gap-2" />
                     <p id={index === 0 ? "instruction-text" : `instruction-text-${index + 1}`}>
                       {item}
                     </p>
@@ -105,7 +105,7 @@ export default function RecipeDetails({items}:{items: Recipe[]}) {
         <h3 id="more-recipes-title">
           More Recipes
         </h3>
-        <div id="more-recipes-list" className="flex flex-row flex-wrap justify-center items-center p-0 gap-8">
+        <div id="more-recipes-list" className="flex flex-row flex-wrap justify-center items-center gap-8">
             {filteredRecipeList.map((item) => (
               <div key={item.id} className="w-full lg:w-94">
                 <RecipeCard item={item} />

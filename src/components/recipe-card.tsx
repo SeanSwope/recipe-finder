@@ -14,13 +14,13 @@ function RecipeCard({ item }: { item: Recipe }) {
 
   return ( 
 
-    <article id="recipe-item" className="flex flex-col items-start p-2 gap-4 w-full bg-neutral-0 border border-neutral-200 shadow-[0px_8px_16px_-9px_rgba(22,58,52,0.16)] rounded-2.5">
-      <div id="recipe-top" className="flex flex-col items-start p-0 gap-4 w-full">
-        <div id="recipe-thumbnail" className="flex flex-col justify-center items-center p-0 gap-2.5 w-full rounded-[10px]">
-          <picture id="recipe-thumbnail-img" className="w-full h-autorounded-[10px]">
-            <source className="opacity-100" media="(min-width: 768px)" srcSet={imageSrcLarge} />
+    <article id="recipe-item" className="flex flex-col items-start p-2 gap-4 w-full bg-neutral-0 border border-neutral-200 shadow-[0px_8px_16px_-9px_rgba(22,58,52,0.16)] rounded-[10px]">
+      <div id="recipe-top" className="flex flex-col items-start gap-4 w-full">
+        <div id="recipe-thumbnail" className="flex flex-col justify-center items-center gap-2.5 w-full rounded-[10px]">
+          <picture id="recipe-thumbnail-img" className="w-full h-auto rounded-[10px]">
+            <source media="(min-width: 768px)" srcSet={imageSrcLarge} />
             <img
-              className="block w-full aspect-3/2 object-cover opacity-100"
+              className="block w-full aspect-3/2 object-cover"
               src={imageSrcSmall}
               alt={`Prepared ${item.title}`}
             />          
@@ -28,20 +28,20 @@ function RecipeCard({ item }: { item: Recipe }) {
         </div>
 
         <div id="recipe-info" className="flex flex-col items-start py-0 px-2 gap-4 w-full">
-          <div id="description-container" className="flex flex-col items-start p-0 gap-2.5 color-neutral-900">
+          <div id="description-container" className="flex flex-col items-start gap-2.5 color-neutral-900">
             <h5 id="recipe-title">{item.title}</h5>
             <p id="recipe-description">{item.overview}</p>
           </div>
-          <div id="details-container" className="flex flex-row flex-wrap items-center content-center p-0 gap-y-2 gap-x-4">
-            <div id="servings-container" className="flex flex-row justify-center items-center p-0 gap-1.5 rounded-0">
+          <div id="details-container" className="flex flex-row flex-wrap items-center content-center gap-y-2 gap-x-4">
+            <div id="servings-container" className="flex flex-row justify-center items-center gap-1.5">
               <img id="user" src={servingsIcon} alt="" aria-hidden="true" />
               <p id="servings">Servings: {item.servings}</p>
             </div>
-            <div id="prep-container" className="flex flex-row justify-center items-center p-0 gap-1.5">
+            <div id="prep-container" className="flex flex-row justify-center items-center gap-1.5">
               <img id="timer" src={prepTimeIcon} alt="" aria-hidden="true" />
               <p id="prep-time">Prep: {item.prepMinutes} mins</p>
             </div>
-            <div id="cook-container" className="flex flex-row justify-center items-center p-0 gap-1.5">
+            <div id="cook-container" className="flex flex-row justify-center items-center gap-1.5">
               <img id="food-3" src={cookTimeIcon} alt="" aria-hidden="true" />
               <p id="cook-time">Cook: {item.cookMinutes} mins</p>
             </div>
