@@ -44,9 +44,8 @@ export default function RecipeDetails({items}:{items: Recipe[]}) {
             {recipeItem.title}
           </span>
         </nav>
-        <div id="recipe-content" className="flex flex-col items-start p-0 gap-10">
-          <img id="recipe-thumbnail-img" src={imageSrc} alt={`Prepared ${recipeItem.title}`} className="w-85.75 h-85.75 rounded-[10px]" />
-
+        <div id="recipe-content" className="grid grid-cols-1 lg:grid-cols-2 items-start p-0 gap-10">
+          <img id="recipe-thumbnail-img" src={imageSrc} alt={`Prepared ${recipeItem.title}`} className="w-full h-auto rounded-[10px]" />
           <div id="recipe-info" className="flex flex-col items-start p-0 gap-5">
             <h1 id="recipe-name">
               {recipeItem.title}
@@ -102,15 +101,17 @@ export default function RecipeDetails({items}:{items: Recipe[]}) {
         </div>
       </article>
 
-      <section id="more-recipes-section" className="flex flex-col justify-center items-center py-12 px-0 gap-6">
+      <section id="more-recipes-section" className="flex flex-col lg:flex-row lg:flex-wrap justify-center items-center lg:justify-start lg:items-start py-12 px-0 gap-6">
         <h3 id="more-recipes-title">
           More Recipes
         </h3>
         <div id="more-recipes-list" className="flex flex-row flex-wrap justify-center items-center p-0 gap-8">
-          {filteredRecipeList.map((item) => (
-            <RecipeCard key={item.id} item={item} />
-          ))}
-        </div>
+            {filteredRecipeList.map((item) => (
+              <div key={item.id} className="w-full lg:w-94">
+                <RecipeCard item={item} />
+              </div>
+            ))}
+          </div>
       </section>
     </article>
   )

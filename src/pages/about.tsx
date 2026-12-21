@@ -13,9 +13,9 @@ function AboutPage() {
 
   return ( 
     <>
-    <section id="content-section" className="flex flex-col gap-10 pr-4 pl-4 pt-10 pb-21">
+    <section id="content-section" className="grid grid-cols-1 lg:grid-cols-2 gap-10 px-4 pt-10 pb-21">
       <div id="text-and-image-section" className="flex flex-col p-0 gap-6">
-        <div id="title-container" className="w-fit pr-1.5 pl-1.5 pt-0.5 pb-0.5 rounded-md bg-orange-500 text-neutral-900">
+        <div id="title-container" className="w-fit pr-1.5 pl-1.5 py-0.5 rounded-md bg-orange-500 text-neutral-900">
           <span id="title">Our mission</span>
         </div>
 
@@ -33,9 +33,10 @@ function AboutPage() {
         </div>
       </div>
  
-      <picture id="our-mission-image" className="block aspect-3/2 w-full object-cover opacity-100 roundeds-md">
-        <source className="opacity-100 w-full" media="(min-width: 768px)" srcSet={AboutOurMissionLarge} />
+      <picture id="our-mission-image" className="block aspect-3/2 w-full object-cover overflow-hidden rounded-md">
+        <source media="(min-width: 768px)" srcSet={AboutOurMissionLarge} />
         <img
+          className="w-full h-full object-cover"
           src={AboutOurMissionSmall}
           alt="About Our Mission"
         />      
@@ -44,50 +45,48 @@ function AboutPage() {
     
     {/* Why we exist section */}
 
-    <section id="why-we-exist-section" className="flex flex-col gap-10 px-4 pt-10 pb-21">
-      <div id="why-we-exist-title" className="flex flex-col p-0 gap-1.5">
-        <h2>
-          Why we exist
-        </h2>
+    <section id="why-we-exist-section" className="grid grid-cols-1 lg:grid-cols-[2fr_3fr] gap-10 px-4 pt-10 pb-16">
+      <h2>
+        Why we exist
+      </h2>
 
-        <div id="why-we-exist-content" className="flex flex-col gap-4 text-neutral-800">
-          <div id="why-we-exist-item-1" className="flex gap-5">
-            <div id="why-we-exist-item-1-arrow" className="w-8 h-8 shrink-0">
-              <img src={ArrowBullet} alt="" aria-hidden="true" />
-            </div>
-            <div id="why-we-exist-item-1-text">
-              <h4 id="why-we-exist-item-1-heading">Cut through the noise.</h4>
-                <div id="why-we-exist-item-1-description">
-                  The internet is bursting with recipes, yet most busy cooks 
-                  still default to take-away or packaged foods. We curate a 
-                  tight collection of fool-proof dishes so you can skip the 
-                  scrolling and start cooking.
-                </div>
+      <div id="why-we-exist-content" className="flex flex-col gap-4 text-neutral-800">
+        <div id="why-we-exist-item-1" className="flex gap-5">
+          <div id="why-we-exist-item-1-arrow" className="w-8 h-8 shrink-0">
+            <img src={ArrowBullet} alt="" aria-hidden="true" />
+          </div>
+          <div id="why-we-exist-item-1-text">
+            <h4 id="why-we-exist-item-1-heading">Cut through the noise.</h4>
+              <div id="why-we-exist-item-1-description">
+                The internet is bursting with recipes, yet most busy cooks 
+                still default to take-away or packaged foods. We curate a 
+                tight collection of fool-proof dishes so you can skip the 
+                scrolling and start cooking.
+              </div>
+          </div>
+        </div>
+        <div id="why-we-exist-item-2" className="flex gap-5">
+          <div id="why-we-exist-item-2-arrow" className="w-8 h-8 shrink-0">
+            <img src={ArrowBullet} alt="" aria-hidden="true" />
+          </div>
+          <div id="why-we-exist-item-2-text">
+            <h4 id="why-we-exist-item-2-heading">Empower home kitchens.</h4>
+            <div id="why-we-exist-item-2-description">
+              When you control what goes into your meals, you control how 
+              you feel. Every recipe is built around unrefined ingredients 
+              and ready in about half an hour of active prep.
             </div>
           </div>
-          <div id="why-we-exist-item-2" className="flex gap-5">
-            <div id="why-we-exist-item-2-arrow" className="w-8 h-8 shrink-0">
-              <img src={ArrowBullet} alt="" aria-hidden="true" />
-            </div>
-            <div id="why-we-exist-item-2-text">
-              <h4 id="why-we-exist-item-2-heading">Empower home kitchens.</h4>
-              <div id="why-we-exist-item-2-description">
-                When you control what goes into your meals, you control how 
-                you feel. Every recipe is built around unrefined ingredients 
-                and ready in about half an hour of active prep.
-              </div>
-            </div>
+        </div>
+        <div id="why-we-exist-item-3" className="flex gap-5">
+          <div id="why-we-exist-item-3-arrow" className="w-8 h-8 shrink-0">
+            <img src={ArrowBullet} alt="" aria-hidden="true" />
           </div>
-          <div id="why-we-exist-item-3" className="flex gap-5">
-            <div id="why-we-exist-item-3-arrow" className="w-8 h-8 shrink-0">
-              <img src={ArrowBullet} alt="" aria-hidden="true" />
-            </div>
-            <div id="why-we-exist-item-3-text">
-              <h4 id="why-we-exist-item-3-heading">Make healthy look good.</h4>
-              <div id="why-we-exist-item-3-description">
-                High-resolution imagery shows you exactly what success looks 
-                like—because we eat with our eyes first, and confidence matters.
-              </div>
+          <div id="why-we-exist-item-3-text">
+            <h4 id="why-we-exist-item-3-heading">Make healthy look good.</h4>
+            <div id="why-we-exist-item-3-description">
+              High-resolution imagery shows you exactly what success looks 
+              like—because we eat with our eyes first, and confidence matters.
             </div>
           </div>
         </div>
@@ -96,7 +95,7 @@ function AboutPage() {
 
 {/* Our food philosophy section */}
   
-    <section id="main-section" className="flex flex-col items-start gap-10 py-12 px-4 text-neutral-800">
+    <section id="main-section" className="grid grid-cols-1 lg:grid-cols-[2fr_3fr] items-start gap-10 py-12 px-4 text-neutral-800">
       <h2>
         Our food philosophy
       </h2>
@@ -151,17 +150,17 @@ function AboutPage() {
 
     {/* Beyond the plate section */}
   
-    <section id="beyond-the-plate-section" className="flex flex-col items-start gap-8 py-12 px-4">
+    <section id="beyond-the-plate-section" className="grid grid-cols-1 lg:grid-cols-2 items-start gap-8 py-12 px-4">
       <div id="beyond-the-plate-text" className="flex flex-col items-start p-0 gap-5">
         <div id="beyond-the-plate-title">
           <h2>Beyond the plate</h2>
           </div>
 
-        <div id="beyond-the-plate-description-container" className="flex flex-col justify-center items-center p-0 gap-3 text-neutral-800">
+        <div id="beyond-the-plate-description-container" className="flex flex-col justify-start items-start p-0 gap-3 text-neutral-800">
           <div id="beyond-the-plate-description">
             We believe food is a catalyst for community and well-being. By sharing approachable recipes, we hope to:
           </div>
-          <div id="beyond-the-plate-description-list">
+          <div id="beyond-the-plate-description-list" className="pl-2.5">
             <ul style={ulStyle}>
               <li>Encourage family dinners and social cooking.</li>
               <li>Reduce reliance on single-use packaging and delivery waste.</li>
@@ -178,8 +177,6 @@ function AboutPage() {
             alt="Beyond the plate."
           />
         </picture>
-
-
       </div>
     </section>
   

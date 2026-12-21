@@ -9,7 +9,7 @@ function ReadyToCook() {
         src={imageKnifeSquiggle}
         alt=""
         aria-hidden="true"
-        className="absolute -right-12 -top-12.5
+        className="absolute -right-12 -top-12.5 lg:-top-8
               h-auto w-[171.78px] max-w-none
               opacity-100 hidden md:block
                z-0"/>
@@ -17,7 +17,7 @@ function ReadyToCook() {
           src={imageForkSquiggle}
           alt=""
           aria-hidden="true"
-          className="absolute -left-12 -bottom-12
+          className="absolute -left-12 -bottom-12 lg:-bottom-8
                 h-auto w-[179.13px] max-w-none
                 opacity-100 hidden md:block
                 z-0"/>
