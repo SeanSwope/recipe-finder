@@ -51,7 +51,6 @@ function HomePage() {
 						className='flex items-center py-4 px-8 rounded-[10px] bg-neutral-900 text-white text-center transition-colors duration-200 hover:bg-neutral-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900 focus-visible:ring-offset-2 active:bg-neutral-950'>
 						Start exploring
 					</Link>
-					sg
 				</div>
 				<div className='relative z-10 flex flex-col justify-center items-center w-full aspect-3/2'>
 					<picture>
@@ -77,7 +76,7 @@ function HomePage() {
 				</div>
 				<div
 					id='feature-list'
-					className='flex flex-col items-start gap-4.5'>
+					className='grid grid-cols-1f lg:grid-cols-3 items-start gap-4.5'>
 					<div
 						id='feature-item-1'
 						className='flex flex-col items-start gap-1.5'>
