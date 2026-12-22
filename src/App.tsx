@@ -58,6 +58,7 @@ function App() {
               path='/recipe/:id' 
               element={<RecipeDetails items={recipes} />}
             />
+            <Route path='*' element={<HomePage />} />
 					</Routes>
 				)}
 			</main>
