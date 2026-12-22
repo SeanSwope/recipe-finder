@@ -4,22 +4,16 @@ import chevronDownIcon from '../assets/images/icon-chevron-down.svg';
 import searchIcon from '../assets/images/icon-search.svg';
 import type { Recipe } from '../types/recipe';
 
-const prepTimeOptions = ['0 minutes', '5 minutes', '10 minutes'];
-const cookTimeOptions = [
-	'0 minutes',
-	'5 minutes',
-	'10 minutes',
-	'15 minutes',
-	'20 minutes',
-];
+const prepTimeOptions = [ 0, 5, 10 ];
+const cookTimeOptions = [	0, 5, 10, 15, 20 ];
 
 function RecipesPage({ items }: { items: Recipe[] }) {
 	const [searchQuery, setSearchQuery] = useState('');
 	const filtersRef = useRef<HTMLDivElement | null>(null);
 	const [isPrepTimeDropdownOpen, setIsPrepTimeDropdownOpen] = useState(false);
 	const [isCookTimeDropdownOpen, setIsCookTimeDropdownOpen] = useState(false);
-	const [prepTimeFilter, setPrepTimeFilter] = useState<string[]>([]);
-	const [cookTimeFilter, setCookTimeFilter] = useState<string[]>([]);
+	const [prepTimeFilter, setPrepTimeFilter] = useState<number[]>([]);
+	const [cookTimeFilter, setCookTimeFilter] = useState<number[]>([]);
 
 	const recipes = useMemo(() => {
 		if (
@@ -30,20 +24,23 @@ function RecipesPage({ items }: { items: Recipe[] }) {
 			return items.slice();
 		}
 
+    const maxPrepTime = Math.max(...prepTimeFilter);
+    const maxCookTime = Math.max(...cookTimeFilter);
+
 		return items.filter(
 			(item) =>
-				(cookTimeFilter.includes(`${item.cookMinutes} minutes`) ||
-					prepTimeFilter.includes(`${item.prepMinutes} minutes`)) &&
-				(item.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
+				((cookTimeFilter.length === 0 || item.cookMinutes <= maxCookTime) &&
+         (prepTimeFilter.length === 0 || item.prepMinutes <= maxPrepTime) &&
+				 (item.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
 					item.ingredients.some((ingredient) =>
-						ingredient
-							.toLowerCase()
-							.includes(searchQuery.toLowerCase()),
-					)),
+						ingredient.toLowerCase().includes(searchQuery.toLowerCase()),
+					))
+				)
 		);
 	}, [items, cookTimeFilter, prepTimeFilter, searchQuery]);
 
-	const togglePrepTimeFilterOption = (option: string) => {
+
+	const togglePrepTimeFilterOption = (option: number) => {
 		setPrepTimeFilter((currentFilters) => {
 			return currentFilters.includes(option)
 				? currentFilters.filter((filter) => filter !== option)
@@ -55,7 +52,7 @@ function RecipesPage({ items }: { items: Recipe[] }) {
 		setPrepTimeFilter([]);
 	};
 
-	const toggleCookTimeFilterOption = (option: string) => {
+	const toggleCookTimeFilterOption = (option: number) => {
 		setCookTimeFilter((currentFilters) => {
 			return currentFilters.includes(option)
 				? currentFilters.filter((filter) => filter !== option)
@@ -191,7 +188,7 @@ function RecipesPage({ items }: { items: Recipe[] }) {
 												/>
 												<span className="relative h-5 w-5 rounded-full border border-neutral-600 transition-colors duration-200 after:absolute after:left-1/2 after:top-1/2 after:h-2 after:w-2 after:-translate-x-1/2 after:-translate-y-1/2 after:rounded-full after:content-[''] peer-checked:border-neutral-900 peer-checked:after:bg-neutral-900 peer-focus-visible:outline-none peer-focus-visible:ring-2 peer-focus-visible:ring-neutral-900 peer-focus-visible:ring-offset-2" />
 												<span className='text-preset-9 text-neutral-900'>
-													{option}
+													{option} minutes
 												</span>
 											</label>
 										))}
@@ -283,7 +280,7 @@ function RecipesPage({ items }: { items: Recipe[] }) {
 												/>
 												<span className="relative h-5 w-5 rounded-full border border-neutral-600 transition-colors duration-200 after:absolute after:left-1/2 after:top-1/2 after:h-2 after:w-2 after:-translate-x-1/2 after:-translate-y-1/2 after:rounded-full after:content-[''] peer-checked:border-neutral-900 peer-checked:after:bg-neutral-900 peer-focus-visible:outline-none peer-focus-visible:ring-2 peer-focus-visible:ring-neutral-900 peer-focus-visible:ring-offset-2" />
 												<span className='text-preset-9 text-neutral-900'>
-													{option}
+													{option} minutes
 												</span>
 											</label>
 										))}
