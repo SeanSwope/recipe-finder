@@ -173,7 +173,7 @@ function RecipesPage({ items }: { items: Recipe[] }) {
 										{prepTimeOptions.map((option) => (
 											<label
 												key={option}
-												className='flex cursor-pointer items-center gap-3 rounded-sm transition-colors duration-200 hover:text-neutral-600 active:text-neutral-700'>
+												className='group flex cursor-pointer items-center rounded-sm transition-colors duration-200 hover:bg-neutral-200 hover:text-neutral-600 active:text-neutral-700'>
 												<input
 													type='checkbox'
 													checked={prepTimeFilter.includes(
@@ -186,8 +186,8 @@ function RecipesPage({ items }: { items: Recipe[] }) {
 													}
 													className='peer sr-only'
 												/>
-												<span className="relative h-5 w-5 rounded-full border border-neutral-600 transition-colors duration-200 after:absolute after:left-1/2 after:top-1/2 after:h-2 after:w-2 after:-translate-x-1/2 after:-translate-y-1/2 after:rounded-full after:content-[''] peer-checked:border-neutral-900 peer-checked:after:bg-neutral-900 peer-focus-visible:outline-none peer-focus-visible:ring-2 peer-focus-visible:ring-neutral-900 peer-focus-visible:ring-offset-2" />
-												<span className='text-preset-9 text-neutral-900'>
+												<span className="relative h-5 w-5 py-1 px-2 rounded-full border border-neutral-600 transition-colors duration-200 after:absolute after:left-1/2 after:top-1/2 after:h-2 after:w-2 after:-translate-x-1/2 after:-translate-y-1/2 after:rounded-full after:content-[''] group-hover:border-neutral-900 peer-checked:border-neutral-900 peer-checked:after:bg-neutral-900 peer-focus-visible:outline-none peer-focus-visible:ring-2 peer-focus-visible:ring-neutral-900 peer-focus-visible:ring-offset-2" />
+												<span className='text-preset-9 py-1 px-2 text-neutral-900 transition-colors duration-200 group-hover:text-neutral-600'>
 													{option} minutes
 												</span>
 											</label>
@@ -254,7 +254,7 @@ function RecipesPage({ items }: { items: Recipe[] }) {
 							{isCookTimeDropdownOpen && (
 								<div
 									id='cook-time-dropdown-menu'
-									className='absolute top-full left-0 z-50 mt-2 flex w-full flex-col gap-3 border border-neutral-200 bg-neutral-0 p-4'
+									className='absolute top-full left-0 z-50 mt-2 flex w-full flex-col border border-neutral-200 bg-neutral-0 p-4'
 									onKeyDown={(e) => {
 										if (e.key === 'Escape')
 											setIsCookTimeDropdownOpen(false);
@@ -265,7 +265,7 @@ function RecipesPage({ items }: { items: Recipe[] }) {
 										{cookTimeOptions.map((option) => (
 											<label
 												key={option}
-												className='flex cursor-pointer items-center gap-3 rounded-sm transition-colors duration-200 hover:text-neutral-600 active:text-neutral-700'>
+												className='group flex cursor-pointer items-center gap-3 rounded-sm transition-colors duration-200 hover:bg-neutral-200 hover:text-neutral-600 active:text-neutral-700'>
 												<input
 													type='checkbox'
 													checked={cookTimeFilter.includes(
@@ -278,8 +278,8 @@ function RecipesPage({ items }: { items: Recipe[] }) {
 													}
 													className='peer sr-only'
 												/>
-												<span className="relative h-5 w-5 rounded-full border border-neutral-600 transition-colors duration-200 after:absolute after:left-1/2 after:top-1/2 after:h-2 after:w-2 after:-translate-x-1/2 after:-translate-y-1/2 after:rounded-full after:content-[''] peer-checked:border-neutral-900 peer-checked:after:bg-neutral-900 peer-focus-visible:outline-none peer-focus-visible:ring-2 peer-focus-visible:ring-neutral-900 peer-focus-visible:ring-offset-2" />
-												<span className='text-preset-9 text-neutral-900'>
+												<span className="relative h-5 w-5  py-1 px-2 rounded-full border border-neutral-600 transition-colors duration-200 after:absolute after:left-1/2 after:top-1/2 after:h-2 after:w-2 after:-translate-x-1/2 after:-translate-y-1/2 after:rounded-full after:content-[''] group-hover:border-neutral-900 peer-checked:border-neutral-900 peer-checked:after:bg-neutral-900 peer-focus-visible:outline-none peer-focus-visible:ring-2 peer-focus-visible:ring-neutral-900 peer-focus-visible:ring-offset-2" />
+												<span className='text-preset-9  py-1 px-2 text-neutral-900 transition-colors duration-200 group-hover:text-neutral-600'>
 													{option} minutes
 												</span>
 											</label>
@@ -299,7 +299,7 @@ function RecipesPage({ items }: { items: Recipe[] }) {
 					</div>
 					<div
 						id='search-bar'
-						className='relative flex items-center py-2.5 px-4 w-full lg:w-77.5 gap-2 border border-neutral-200 rounded-[10px]'>
+						className='relative flex items-center py-2.5 px-4 w-full lg:w-90 gap-2 border bg-neutral-0 border-neutral-200 rounded-[10px] transition-colors duration-200 hover:bg-neutral-100'>
 						<img
 							src={searchIcon}
 							alt='Search'
@@ -311,7 +311,7 @@ function RecipesPage({ items }: { items: Recipe[] }) {
 							placeholder='Search by name or ingredient...'
 							value={searchQuery}
 							onChange={(e) => setSearchQuery(e.target.value)}
-							className='ml-8 w-full focus:outline-none focus:ring-2 focus:ring-neutral-900 focus:ring-offset-2'
+							className='ml-8 w-full bg-transparent focus:outline-none focus:ring-2 focus:ring-neutral-900 focus:ring-offset-2'
 						/>
 					</div>
 				</div>

@@ -6,13 +6,13 @@ function Footer() {
   return (
     <div className="flex flex-col justify-center md:flex-row md:justify-between w-full mx-auto py-4 md:px-8 md:py-10">
       <nav aria-label="Social media" className="flex justify-center w-full gap-8 mb-2 md:justify-start">
-        <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" title="TikTok">
+        <a className="transition-opacity duration-200 hover:opacity-50 focus-visible:ring-2 focus-visible:ring-neutral-900 focus-visible:ring-offset-2" href="https://tiktok.com" target="_blank" rel="noopener noreferrer" title="TikTok">
           <img src={tiktokIcon} alt="TikTok" />
         </a>
-        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" title="Instagram">
+        <a className="transition-opacity duration-200 hover:opacity-50 focus-visible:ring-2 focus-visible:ring-neutral-900 focus-visible:ring-offset-2" href="https://instagram.com" target="_blank" rel="noopener noreferrer" title="Instagram">
           <img src={instagramIcon} alt="Instagram" />
         </a>
-        <a href="https://bsky.social" target="_blank" rel="noopener noreferrer" title="Bluesky">
+        <a className="transition-opacity duration-200 hover:opacity-50 focus-visible:ring-2 focus-visible:ring-neutral-900 focus-visible:ring-offset-2" href="https://bsky.social" target="_blank" rel="noopener noreferrer" title="Bluesky">
           <img src={blueskyIcon} alt="Bluesky" />
         </a>
       </nav>

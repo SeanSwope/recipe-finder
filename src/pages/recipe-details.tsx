@@ -28,9 +28,13 @@ export default function RecipeDetails({items}:{items: Recipe[]}) {
   return (
     <article id="content-container" className="flex flex-col items-start px-4 py-12">
       <article id="recipe-details" className="flex flex-col w-full px-0 pt-0 pb-12 gap-4">
-        <nav id="breadcrumbs" aria-label="Breadcrumb" className="flex justify-center items-center gap-1.5">
+        <nav id="breadcrumbs" aria-label="Breadcrumb" className="flex justify-start items-center gap-1.5">
 
-          <Link id="breadcrumb-link" to="/recipes">
+          <Link
+            id="breadcrumb-link"
+            to="/recipes"
+            className="transition-colors duration-200 hover:text-neutral-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900 focus-visible:ring-offset-2 active:text-neutral-700"
+          >
             <span>
               Recipes
             </span>
