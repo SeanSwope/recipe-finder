@@ -81,7 +81,7 @@ function HomePage() {
 						id='feature-item-1'
 						className='flex flex-col items-start gap-1.5'>
 						<img
-							className='flex justify-center items-center py-1 px-2 w-15 h-15 max-w-15 max-h-1 box-border bg-neutral-0'
+							className='flex justify-center items-center py-1 px-2 w-15 h-15 max-w-15 max-h-15 box-border bg-neutral-0'
 							src={imageWholeFoodRecipes}
 							alt=''
 							aria-hidden='true'
