@@ -31,11 +31,13 @@ function HomePage() {
 					<div
 						id='hero-text'
 						className='relative flex flex-col items-start gap-2'>
-						<div
-							id='hero-background'
-							className='absolute left-0 top-7.25 w-45.75 h-5.75 bg-orange-500/40'></div>
 						<div>
-							<h1>Healthy meals, zero fuss</h1>
+              <h1>
+                <span className="relative isolate before:absolute before:inset-x-0 before:bottom-1 before:-z-10 before:h-[0.45em] before:bg-orange-500/40">
+                  Healthy
+                </span>
+                {' '}meals, zero fuss
+              </h1>            
 						</div>
 						<div>
 							<p>
